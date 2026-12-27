@@ -8,6 +8,8 @@ Public documentation and showcase for **Chart Data Extractor** — turn chart im
 
 **[webestech.com/farthinkai/chart-data-extractor/](https://webestech.com/farthinkai/chart-data-extractor/)** — the web app.
 
+**[Watch the demo on YouTube](https://www.youtube.com/watch?v=gkdMj-BCC4M)** — chart in, data table out.
+
 This repo hosts the project's public landing page and docs at **https://webestech.github.io/chart-data-extractor-docs/**.
 
 ## What it does
@@ -54,11 +56,12 @@ This repo hosts the project's public landing page and docs at **https://webestec
 
 - Product page: https://webestech.com/farthinkai/chart-data-extractor/
 - Chart Data Extraction Guide: https://webestech.com/farthinkai/chart-data-extraction/
+- Demo video: https://www.youtube.com/watch?v=gkdMj-BCC4M
 - This repo: https://github.com/webestech/chart-data-extractor-docs
 - Site: https://webestech.com/
 
 ## Notes
 
 - This repo intentionally contains **no** application source code or credentials.
-- The demo video is coming soon — check the product page for the YouTube link.
+- The demo video is embedded on the GitHub page — see the Links section above.
 - Built by WEBESTECH.

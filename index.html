@@ -242,18 +242,16 @@
   .faq .answer { padding: 0 22px 18px; color: #c3cddd; font-size: 0.95rem; }
   .faq .answer p { margin: 0; }
 
-  .video-card {
-    border: 1px dashed var(--border-strong); border-radius: 16px; padding: 34px 26px;
-    text-align: center; background: rgba(255,255,255,0.02);
+  .video-embed {
+    position: relative; max-width: 880px; margin: 0 auto;
+    aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden;
+    border: 1px solid var(--border-strong); box-shadow: 0 30px 70px rgba(0,0,0,0.45);
+    background: #000;
   }
-  .video-card .badge {
-    display: inline-flex; align-items: center; gap: 8px;
-    font-size: 0.75rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
-    color: #ffd166; border: 1px solid rgba(255, 209, 102, 0.45); border-radius: 999px;
-    padding: 6px 16px; margin-bottom: 16px;
+  .video-embed iframe {
+    position: absolute; inset: 0; width: 100%; height: 100%; border: 0;
   }
-  .video-card h3 { margin: 0 0 8px; color: #fff; font-size: 1.35rem; }
-  .video-card p { margin: 0 0 4px; color: var(--muted); }
+  .video-links { text-align: center; margin-top: 14px; font-size: 0.9rem; color: var(--muted); }
 
   footer {
     border-top: 1px solid var(--border); margin-top: 72px; padding: 36px 0;
@@ -355,16 +353,16 @@
     </div>
   </section>
 
-  <!-- Video placeholder -->
+  <!-- Demo video -->
   <section aria-label="Demo video">
     <h2 class="section-title">Watch it work</h2>
-    <p class="section-sub">The demo video is being recorded — it will appear here as soon as the YouTube link is live.</p>
-    <div class="video-card">
-      <div class="badge">▶ Demo video coming soon</div>
-      <h3>Chart → CSV, end to end</h3>
-      <p>Upload a chart. See the data table appear. Export as CSV.</p>
-      <p><a href="https://www.youtube.com/results?search_query=chart+data+extractor" target="_blank" rel="noopener noreferrer">Browse existing demos on YouTube →</a></p>
+    <p class="section-sub">Upload a chart. See the data table appear. Export as CSV.</p>
+    <div class="video-embed">
+      <iframe src="https://www.youtube.com/embed/gkdMj-BCC4M" title="Chart Data Extractor demo video"
+        loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen></iframe>
     </div>
+    <p class="video-links"><a href="https://www.youtube.com/watch?v=gkdMj-BCC4M" target="_blank" rel="noopener noreferrer">Watch on YouTube →</a></p>
   </section>
 
   <!-- Pricing -->
@@ -422,7 +420,7 @@
       <a href="https://webestech.com/farthinkai/chart-data-extractor/">Chart Data Extractor</a>
       <a href="https://webestech.com/farthinkai/chart-data-extraction/" target="_blank" rel="noopener noreferrer">Chart Data Extraction Guide</a>
       <a href="https://github.com/webestech/chart-data-extractor-docs">GitHub</a>
-      <a href="https://www.youtube.com/results?search_query=chart+data+extractor" target="_blank" rel="noopener noreferrer">YouTube</a>
+      <a href="https://www.youtube.com/watch?v=gkdMj-BCC4M" target="_blank" rel="noopener noreferrer">YouTube demo</a>
       <a href="https://webestech.com/">webestech.com</a>
     </nav>
     <p>Built by WEBESTECH · Static documentation page — no tracking, no analytics.</p>
