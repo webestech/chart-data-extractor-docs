@@ -53,6 +53,7 @@ This repo hosts the project's public landing page and docs at **https://webestec
 ## Links
 
 - Product page: https://webestech.com/farthinkai/chart-data-extractor/
+- Chart Data Extraction Guide: https://webestech.com/farthinkai/chart-data-extraction/
 - This repo: https://github.com/webestech/chart-data-extractor-docs
 - Site: https://webestech.com/
 
