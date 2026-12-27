@@ -22,9 +22,9 @@ This repo hosts the project's public landing page and docs at **https://webestec
 
 ## Screenshots
 
-**Product overview:**
+**The app — upload a chart and read the extracted data:**
 
-![Chart Data Extractor product overview](assets/hero-product.jpg)
+![Chart Data Extractor web app](assets/hero-product.jpg)
 
 **Real sample charts it reads:**
 
